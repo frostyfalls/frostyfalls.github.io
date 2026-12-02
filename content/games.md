@@ -37,7 +37,7 @@ Fixes: fullscreen toggling not respecting real window size, lagginess after <=1
 hour of play, resizing causing graphical glitchiness, focus loss causing the
 window to minimize.
 
-### Fallout: New Vegas
+## Fallout: New Vegas
 
 Fallout: New Vegas runs under Proton. It crashes without forcing Proton to use
 WineD3D. Afterwards, under normal circumstances, it behaves terribly in a
