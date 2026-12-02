@@ -59,16 +59,19 @@ respect the host desktop:
 gamescope -- %command%
 ```
 
+Fixes: flickering when running at non-native resolution, compositor fullscreen
+requests being ignored, general performance issues.
+
 ## Postal 2
 
-Postal 2 runs natively, but does require gamescope to function properly:
+Postal 2 runs natively, but does require gamescope to function properly. It
+crashes at startup otherwise:
 
 ```
 gamescope -- %command%
 ```
 
-Fixes: flickering when running at non-native resolution, compositor fullscreen
-requests being ignored, general performance issues.
+Fixes: crashing at startup.
 
 ## South Park: The Stick of Truth
 
