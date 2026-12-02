@@ -1,5 +1,5 @@
 {{- define "main" }}
-{{- range .Pages.ByLastmod }}
+{{- range .Pages.ByLastmod.Reverse }}
 <p class="page">
   <span><a href="{{ .RelPermalink }}">{{ .Title }}</a></span>
   <span>{{ time.Format "Jan 2, 2006" .Lastmod }}</span>
