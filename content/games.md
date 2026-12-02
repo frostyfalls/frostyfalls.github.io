@@ -1,6 +1,6 @@
 ---
 title: Games (and fixes)
-lastmod: 2026-12-02 08:42:32
+lastmod: 2026-12-02 09:02:05
 ---
 
 ## gamescope
@@ -20,6 +20,9 @@ lower resolution).
 * `-W`, `-H` to set the host desktop window dimensions (if the host
 compositor doesn't scale windows).
 
+For any fixes below that use gamescope, any of the above options are implied
+and are on a case-by-case basis.
+
 ## Terraria
 
 Terraria runs natively, however as an X window, with SDL2, by default. We can
@@ -36,16 +39,16 @@ window to minimize.
 
 ### Fallout: New Vegas
 
-Fallout: New Vegas runs under Proton. Under normal circumstances, it behaves
-terribly in a desktop; we can fix all of its issues by running it in gamescope
-like so:
+Fallout: New Vegas runs under Proton. It crashes without forcing Proton to use
+WineD3D. Afterwards, under normal circumstances, it behaves terribly in a
+desktop; we can fix all of its issues by running it in gamescope like so:
 
 ```
 PROTON_USE_WINED3D=1 gamescope -- %command%
 ```
 
-Fixes: fullscreen toggling causing window to flicker and eventually not
-respond.
+Fixes: crashing at start, fullscreen toggling causing window to flicker and
+eventually not respond.
 
 ## Here Comes Niko!
 
@@ -56,5 +59,25 @@ respect the host desktop:
 gamescope -- %command%
 ```
 
+## Postal 2
+
+Postal 2 runs natively, but does require gamescope to function properly:
+
+```
+gamescope -- %command%
+```
+
 Fixes: flickering when running at non-native resolution, compositor fullscreen
 requests being ignored, general performance issues.
+
+## South Park: The Stick of Truth
+
+South Park: The Stick of Truth has the same symptoms as Fallout: New Vegas.
+gamescope, again, fixes these:
+
+```
+PROTON_USE_WINED3D=1 gamescope -- %command%
+```
+
+Fixes: crashing at start, fullscreen toggling causing window to flicker and
+eventually not respond.
