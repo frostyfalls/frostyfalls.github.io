@@ -18,7 +18,7 @@ I'll list what I can concretely see being better so far:
 
 * Company backing
 * A real supervision suite: systemd
-* First-class Podman testing
+* First-class Podman support
 * Software testing: Ansible, libvirt
 
 Many might disagree on a company backed project, however this gives me more
@@ -42,11 +42,11 @@ fantastic to work with software in a contained image. This mainly applies to
 a server environment, but even on a desktop, it's great for using software that
 isn't worth packaging for the host operating system.
 
-Ansible and libvirt do work outside of Fedora, quite well in fact. However,
-knowing that the software I use, including those two, are tested upstream on
-the distribution I am running is nice assurance. I will say that using libvirt
-on a non-systemd distribution is quite painful though; since Polkit isn't
-necessary, there's mixed advice out there on securing libvirt.
+Ansible and libvirt do work outside of Fedora. However, knowing that the
+software I use, including those two, are tested upstream on the distribution I
+am running is nice assurance. I will say that using libvirt on a non-systemd
+distribution is quite painful though; since Polkit isn't necessary, there's
+mixed advice out there on securing libvirt.
 
 ## Negatives
 
