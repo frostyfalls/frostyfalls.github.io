@@ -12,6 +12,6 @@ icon = "icon.png"
 
 [menu]
 [[menu.main]]
-name = "owo.codes"
-url = "https://owo.codes/frosty"
+name = "GitHub"
+url = "https://github.com/frostyfalls"
 weight = 10
