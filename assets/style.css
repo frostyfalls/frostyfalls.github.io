@@ -7,8 +7,8 @@ body {
   background: #191919;
   color: #efefef;
   margin: auto;
-  padding: 1em;
-  width: 80ch;
+  padding: 1em 2em;
+  max-width: 90ch;
 }
 
 a {
