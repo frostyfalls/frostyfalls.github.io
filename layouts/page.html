@@ -1,5 +1,7 @@
-{{- define "main" }}
-{{ with .Title }}<h1>{{ . }}</h1>{{ end }}
+{{ define "main" }}
+{{ with .Title | default .Slug }}
+<h1>{{ . }}</h1>
+{{ end }}
 {{ .Content }}
 <p>Last modified {{ time.Format "Jan 2, 2006" .Lastmod }}.</p>
-{{- end }}
+{{ end }}

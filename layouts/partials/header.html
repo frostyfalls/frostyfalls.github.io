@@ -1,0 +1,17 @@
+{{ $links := slice }}
+
+{{ with .Site.Home }}
+{{ $links = $links | append (dict "href" .RelPermalink "label" "Index") }}
+{{ end }}
+
+{{ with .Site.Home.OutputFormats.Get "rss" }}
+{{ $links = $links | append (dict "href" .RelPermalink "label" "Feed") }}
+{{ end }}
+
+{{ range .Site.Menus.main }}
+{{ $links = $links | append (dict "href" .URL "label" .Name) }}
+{{ end }}
+
+{{ with $links }}{{ range . }}
+<a href="{{ .href }}">{{ .label }}</a>;
+{{ end }}{{ end }}

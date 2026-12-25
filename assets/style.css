@@ -1,55 +1,32 @@
+html {
+  background: #212121;
+}
+
 body {
-  background-color: #181818;
-  color: #eeeeee;
-  font-family: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
-  font-weight: normal;
-  margin: 0 auto;
-  padding: 0 1em;
-  max-width: 80ch;
+  font-family: system-ui, sans-serif;
+  background: #191919;
+  color: #efefef;
+  margin: auto;
+  padding: 1em;
+  width: 80ch;
 }
 
 a {
-  color: #9addff;
+  color: #88e678;
+  text-decoration: none;
 }
 
-hr {
-  border: none;
-  border-top: 1px dashed #787878;
-}
-
-li {
-  list-style: square;
-}
-
-code, pre {
-  background-color: #222222;
+a:hover {
+  color: #fff44b;
+  text-decoration: underline;
 }
 
 pre {
   padding: 0.5em;
-  overflow-x: scroll;
+  border: 1px dashed #666666;
 }
 
-.page {
-  display: grid;
-  grid-template-columns: 1fr max-content;
-}
-
-@media (prefers-color-scheme: light) {
-  body {
-    background-color: #ffffff;
-    color: #101010;
-  }
-
-  a {
-    color: #66aacc;
-  }
-
-  hr {
-    border-top: 1px dashed #242424;
-  }
-
-  code, pre {
-    background-color: #bbbbbb;
-  }
+header {
+  border-bottom: 1px dashed #666666;
+  font-size: large;
 }

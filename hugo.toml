@@ -1,17 +1,15 @@
-baseURL = "https://f.rvl.onl"
-locale = "en-us"
-title = "f.rvl.onl"
-disableKinds = ["rss", "sitemap", "taxonomy"]
-disableHugoGeneratorInject = true
+baseURL = 'https://f.rvl.onl'
+locale = 'en-us'
+title = 'f.rvl.onl'
 uglyURLs = true
+frontmatter.date = [':filename', ':default']
+permalinks.blog = ':2006/:01/:slug'
 
-[params]
-styleCss = "style.css"
-themeColor = "#9addff"
-icon = "icon.png"
+[params.meta]
+style = 'style.css'
+icon = 'icon.png'
 
-[menu]
 [[menu.main]]
-name = "GitHub"
-url = "https://github.com/frostyfalls"
+name = 'GitHub'
+url = 'https://github.com/frostyfalls'
 weight = 10

@@ -1,0 +1,12 @@
+{{ define "main" }}
+{{ .Content }}
+  {{ $pages := where .Site.RegularPages "Section" "blog" }}
+  {{ range $pages.GroupByDate "2006" }}
+    <h2>{{ .Key }}</h2>
+    <ul>
+    {{ range .Pages }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> ({{ time.Format "Jan 2, 2006" .PublishDate }})</li>
+    {{ end }}
+    </ul>
+  {{ end }}
+{{ end }}

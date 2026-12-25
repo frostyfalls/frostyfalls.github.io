@@ -1,7 +1,6 @@
----
-title: First impressions of Fedora
-lastmod: 2026-12-12 22:59:40
----
++++
+title = 'First impressions of Fedora Linux'
++++
 
 ## Introduction
 
