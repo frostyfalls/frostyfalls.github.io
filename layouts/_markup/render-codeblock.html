@@ -1,0 +1,10 @@
+{{ $title := .Attributes.title }}
+{{ $codeblock := transform.HighlightCodeBlock . }}
+{{ with $title }}
+<pre style="margin-bottom: 0; border-bottom-style: dashed;">
+{{ . }}
+</pre>
+{{ end }}
+<pre {{ if $title }}style="margin-top: 0; border-top: 0;"{{ end }}>
+{{ $codeblock.Inner }}
+</pre>

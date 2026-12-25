@@ -1,0 +1,43 @@
+{{/* i kind of hate this but it works for now */}}
+{{/* yes i should probably be using - everywhere */}}
+
+{{ $destination := .Destination }}
+{{ $ext := path.Ext $destination }}
+{{ $image := .Page.Resources.Get $destination }}
+{{ $altText := .Text }}
+{{ $formats := slice }}
+{{ if in (slice ".jpg" ".jpeg" ".png") (lower $ext) }}
+  {{ $formats = slice "avif" "webp" }}
+{{ end }}
+{{ $widths := slice 480 768 1024 1366 1920 }}
+
+{{ with $image }}
+<a href="{{ .RelPermalink }}">
+  <picture>
+    {{ range $format := $formats }}
+      {{ with $image.Process $format }}
+        <source
+          srcset="
+          {{ with $widths }}
+            {{ range $i, $e := . }}
+              {{- if ge $image.Width . }}
+              {{- if $i }}, {{ end }}{{ ($image.Resize (print . "x webp")).RelPermalink }} {{ . }}w
+              {{- end -}}
+            {{ end }}
+          {{ end }}
+          " type="{{ .MediaType.Type }}">
+      {{ end }}
+    {{ end }}
+    {{ with $image.Resize (print .Width "x jpeg") }}
+      <img
+        src="{{ .RelPermalink }}"
+        alt="{{ $altText }}"
+        loading="lazy"
+        decoding="async"
+        width="{{ .Width }}"
+        height="{{ .Height }}"
+        type="{{ .MediaType.Type }}">
+    {{ end }}
+  </picture>
+</a>
+{{ end }}

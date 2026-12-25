@@ -23,10 +23,25 @@ a:hover {
 
 pre {
   padding: 0.5em;
-  border: 1px dashed #666666;
+  background: #222222;
+  border: 1px solid #666;
 }
 
 header {
-  border-bottom: 1px dashed #666666;
   font-size: large;
+}
+
+hr,
+header {
+  border: none;
+  border-bottom: 1px dashed #666666;
+}
+
+footer {
+  border-top: 1px dashed #666666;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
