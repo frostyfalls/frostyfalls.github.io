@@ -1,6 +1,6 @@
-baseURL = 'https://f.rvl.onl'
+baseURL = 'https://frostyfalls.org'
 locale = 'en-us'
-title = 'f.rvl.onl'
+title = 'frostyfalls.org'
 uglyURLs = true
 frontmatter.date = [':filename', ':default']
 permalinks.blog = ':2006/:01/:slug'
